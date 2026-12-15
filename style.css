@@ -1,0 +1,227 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    fon-family : 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f5ef;
+    color : #3e342c;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+
+}
+
+header {
+    background-color: #e8dccb;
+    color : #4a382c;
+    text-align: center;
+    padding: 40px 20px;
+}
+header h1 {
+    font-size: 2.3rem;
+    font-weight: bold;
+    magin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.1rem;
+    margin: 0;
+}
+.encabezado-principal {
+    background: linear-gradient(135deg, #e8dccb, #d2bda5);
+    padding: 55px 20px;
+}
+.encabezado-principal h1{
+    letter-spacing: 1px;
+}
+.encabezado-principal p{
+    color: #604735;
+}
+
+.menu-biblioteca{
+    background-color: #604735;
+
+}
+
+.menu-biblioteca .navbar-brand {
+    color : #fffaf2;
+
+}
+.menu-biblioteca .nav-link {
+    color: #f8eee1;
+    margin-left: 12px;
+}
+.menu-biblioteca .nav-link:hover {
+    color: #e6c9a8;
+}
+h2 {
+    color: #604735;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+h3{
+    color: #80634b;
+
+}
+section{
+    padding: 45px 25px;
+    margin: 25px auto;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+aside{
+    background-color: #eee3d5;
+    padding: 25px;
+    margin: 25px;
+    border-radius: 12px;
+}
+footer{
+    background-color: #604735;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p{
+    margin: 5px;
+}
+.inicio-principal{
+    background-color: #fffdf9;
+    border-radius: 15px;
+    padding: 45px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+}
+.inicio-principal h2{
+    font-size: 2rem;
+}
+.imagen-inicio {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}   
+.btn-biblioteca{
+    background-color: #604735;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+.btn-biblioteca:hover{
+    background-color: #80634b;
+    color: white;
+
+}
+@media (max-width: 768px){
+    .inicio-principal{
+        padding: 25px 15px;
+    }  
+    .inicio-principal h2{
+        font-size: 1.6rem;
+    }
+    .imagen-inicio{
+        margin-top: 20px;
+    }          
+}
+.quienes-somos {
+    background-color: #eee3d5;
+    border-radius: 15px;
+    padding: 40px;
+}
+
+.quienes-somos h3 {
+    margin-bottom: 20px;
+}
+
+.imagen-biblioteca {
+    max-height: 350px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.servicios {
+    padding: 45px 25px;
+}
+
+.tarjeta-servicio {
+    background-color: #fffdf9;
+    border: 1px solid #e2d3c2;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-servicio .card-body {
+    padding: 25px;
+}
+
+.tarjeta-servicio h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+.contacto {
+    background-color: #eee3d5;
+    border-radius: 15px;
+    padding: 45px 25px;
+}
+
+.formulario-contacto {
+    background-color: #fffdf9;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.formulario-contacto .form-control {
+    border: 1px solid #cbb9a5;
+    padding: 12px;
+}
+
+.formulario-contacto .form-control:focus {
+    border-color: #80634b;
+    box-shadow: 0 0 0 0.2rem rgba(128, 99, 75, 0.2);
+}
+
+.informacion-contacto a {
+    color: #604735;
+    font-weight: bold;
+}
+#video {
+    background-color: #fffdf9;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#video h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#video .ratio {
+    max-width: 850px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+}
+aside {
+    background-color: #eee3d5;
+    border-left: 5px solid #80634b;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 1100px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+aside h2,
+aside h3 {
+    margin-bottom: 15px;
+}
