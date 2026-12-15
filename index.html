@@ -7,7 +7,7 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Sistema de Gestion de Biblioteca</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
@@ -43,6 +43,9 @@
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#servicios">Servicios</a>    
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
                     </li>
                 </ul>
             </div>
@@ -90,7 +93,7 @@
         </section>
         <section id="quienes-somos" class="container quienes-somos">
             <div class="row align-items-center">
-                <article class="col-lg-12">
+                <article class="col-lg-6">
                     <h2>Quienes Somos</h2>
                     <h3>Acerca de nuestro proyecto</h3>
                     <p>
@@ -103,6 +106,11 @@
                         Mediante este sistema, se busca que la administración de una biblioteca sea más sencilla, organizada y eficiente.
                     </p>
                 </article>
+                <div class="col-lg-6 text-center">
+                    <img src="imagenes/biblioteca.jpg"
+                        alt="Interior de una biblioteca"
+                        class="img-fluid imagen-biblioteca">
+                </div>
                 
             </div>            
         </section>
@@ -210,7 +218,7 @@
                     <form class="formulario-contacto">
                         <div class="mb-3">
                             <label for="nombre" class="form-label">Nombre completo</label>
-                            <input type="text" ckass="form-control"
+                            <input type="text" class="form-control"
                             id="nombre" placeholder="Por favor, ingresa tu nombre completo" required>
                         </div>
                         <div class="mb-3">
